@@ -1,0 +1,22 @@
+# Compiled Java Files
+*.class
+
+
+#IDE Files
+.vscode/
+.idea/
+*.iml
+
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+
+# Log Files
+*.log
+
+
+# Temporary Files
+*~
+*.tmp
